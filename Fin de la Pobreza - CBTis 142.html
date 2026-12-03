@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fin de la Pobreza en México - CBTis 142</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0a1e3a;overflow-x:hidden}
+html{scroll-behavior:smooth}
+.barra-top{background:#0a1e3a;color:#fff;padding:12px 20px;font-size:14px;font-weight:bold;display:flex;justify-content:space-between;position:sticky;top:0;z-index:10}
+.barra-top a{color:#fff;text-decoration:none;margin-left:12px}
+.hero{background:linear-gradient(to bottom,#e91e63 0%,#ff5722 60%,#ff6d00 100%);color:#fff;padding:40px 25px;display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap;position:relative;overflow:hidden}
+.hero h1{font-size:55px;font-weight:900;line-height:1.1;text-transform:uppercase;flex:1;text-shadow:3px 3px 0px rgba(0,0,0,.2)}
+.info-box{background:rgba(255,255,255,.22);padding:22px;border-radius:16px;font-size:15px;line-height:1.8;max-width:430px;flex:1;backdrop-filter:blur(5px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.seccion{background:#0a3d62;color:#fff;padding:28px;position:relative}
+.seccion h2{font-size:27px;text-transform:uppercase;border-bottom:4px solid #ff6d00;display:inline-block;padding-bottom:6px;margin-bottom:16px}
+.contenido{background:#fff;color:#333;padding:26px;border-radius:18px;line-height:1.8;font-size:17px;box-shadow:0 10px 25px rgba(0,0,0,.25)}
+.contenido h3{color:#0a3d62;margin:16px 0 8px;font-size:20px}
+.contenido ul{margin-left:22px}
+.contenido li{margin-bottom:14px}
+.contenido li b{color:#0a3d62}
+.foto{width:100%;height:300px;object-fit:cover;border-radius:14px;margin:14px 0;display:block}
+.pie-foto{font-size:14px;color:#666;text-align:center;margin-bottom:14px}
+.footer{background:#0a1e3a;color:#fff;text-align:center;padding:16px;font-size:14px}
+.volver{text-align:center;margin-top:20px}
+.volver a{background:#e91e63;color:white;padding:12px 25px;border-radius:20px;text-decoration:none;font-weight:bold;display:inline-block;box-shadow:0 4px 10px rgba(233,30,99,.5)}
+.flecha-flotante{position:fixed;bottom:20px;right:20px;background:#e91e63;color:#fff;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.4);z-index:99}
+.tabla{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px}
+.tabla th{background:#0a3d62;color:#fff;padding:12px;text-align:left}
+.tabla td{padding:12px;border-bottom:1px solid #ddd}
+.tabla tr:nth-child(even){background:#fff3f0}
+.destacado{background:#fff3e0;border-left:6px solid #ff6d00;padding:16px;border-radius:10px;margin:14px 0}
+.mariposa{position:fixed;width:110px;height:90px;pointer-events:none;z-index:999;perspective:1000px}
+.mariposa svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 6px rgba(255,255,255,.7))}
+.ala-izq{transform-origin:55px 45px;animation:abreIzq .5s infinite alternate ease-in-out}
+.ala-der{transform-origin:55px 45px;animation:abreDer .5s infinite alternate ease-in-out}
+@keyframes abreIzq{from{transform:rotateY(70deg)}to{transform:rotateY(0deg)}}
+@keyframes abreDer{from{transform:rotateY(-70deg)}to{transform:rotateY(0deg)}}
+.v1{animation:vuelo1 13s infinite ease-in-out}
+.v2{animation:vuelo2 17s infinite ease-in-out}
+.v3{animation:vuelo3 15s infinite ease-in-out}
+.v4{animation:vuelo4 19s infinite ease-in-out}
+.v5{animation:vuelo5 14s infinite ease-in-out}
+.v6{animation:vuelo6 21s infinite ease-in-out}
+.v7{animation:vuelo1 16s infinite ease-in-out}
+.v8{animation:vuelo2 18s infinite ease-in-out}
+@keyframes vuelo1{0%{transform:translate(-10vw,80vh) rotate(8deg) scale(.9)}25%{transform:translate(25vw,20vh) rotate(-8deg) scale(1.1)}50%{transform:translate(60vw,60vh) rotate(10deg) scale(.9)}75%{transform:translate(85vw,15vh) rotate(-5deg) scale(1.2)}100%{transform:translate(-10vw,80vh) rotate(8deg) scale(.9)}}
+@keyframes vuelo2{0%{transform:translate(110vw,30vh) rotate(-12deg) scale(1)}25%{transform:translate(70vw,70vh) rotate(8deg) scale(.8)}50%{transform:translate(30vw,10vh) rotate(-8deg) scale(1.2)}75%{transform:translate(5vw,50vh) rotate(5deg) scale(.9)}100%{transform:translate(110vw,30vh) rotate(-12deg) scale(1)}}
+@keyframes vuelo3{0%{transform:translate(50vw,110vh) rotate(0deg) scale(.8)}25%{transform:translate(10vw,40vh) rotate(15deg) scale(1)}50%{transform:translate(50vw,20vh) rotate(-12deg) scale(1.1)}75%{transform:translate(90vw,60vh) rotate(8deg) scale(.8)}100%{transform:translate(50vw,110vh) rotate(0deg) scale(.8)}}
+@keyframes vuelo4{0%{transform:translate(0vw,10vh) rotate(8deg) scale(1.1)}25%{transform:translate(40vw,80vh) rotate(-8deg) scale(.9)}50%{transform:translate(80vw,30vh) rotate(12deg) scale(1.2)}75%{transform:translate(40vw,10vh) rotate(-5deg) scale(.8)}100%{transform:translate(0vw,10vh) rotate(8deg) scale(1.1)}}
+@keyframes vuelo5{0%{transform:translate(90vw,90vh) rotate(-8deg) scale(.9)}25%{transform:translate(60vw,20vh) rotate(8deg) scale(1.2)}50%{transform:translate(20vw,70vh) rotate(-12deg) scale(.8)}75%{transform:translate(60vw,50vh) rotate(5deg) scale(1)}100%{transform:translate(90vw,90vh) rotate(-8deg) scale(.9)}}
+@keyframes vuelo6{0%{transform:translate(20vw,0vh) rotate(5deg) scale(1)}25%{transform:translate(80vw,40vh) rotate(-8deg) scale(.8)}50%{transform:translate(30vw,90vh) rotate(8deg) scale(1.1)}75%{transform:translate(10vw,30vh) rotate(-8deg) scale(.9)}100%{transform:translate(20vw,0vh) rotate(5deg) scale(1)}}
+.estrellita{position:fixed;pointer-events:none;z-index:998;text-shadow:0 0 12px #fff,0 0 20px #ffde59;animation:brilla 1.2s infinite alternate ease-in-out}
+@keyframes brilla{from{transform:scale(.7) rotate(0deg);opacity:.5}to{transform:scale(1.3) rotate(20deg);opacity:1}}
+.e1{top:15%;left:8%;font-size:28px}.e2{top:30%;right:10%;font-size:22px;animation-delay:.3s}.e3{top:55%;left:5%;font-size:32px;animation-delay:.6s}.e4{top:12%;right:35%;font-size:18px;animation-delay:.9s}.e5{top:70%;right:20%;font-size:28px;animation-delay:.2s}.e6{top:40%;left:45%;font-size:20px;animation-delay:.5s}.e7{top:85%;left:30%;font-size:26px;animation-delay:.8s}.e8{top:65%;left:65%;font-size:18px;animation-delay:1s}.e9{top:25%;left:25%;font-size:24px;animation-delay:.4s}.e10{top:78%;right:40%;font-size:22px;animation-delay:.7s}
+.fugaz{position:fixed;width:90px;height:3px;background:linear-gradient(90deg,transparent,#fff,#ffde59);border-radius:10px;pointer-events:none;z-index:998;opacity:0}
+.f1{top:10%;left:20%;transform:rotate(25deg);animation:fugaz 6s infinite}.f2{top:20%;left:60%;transform:rotate(25deg);animation:fugaz 9s infinite;animation-delay:3s}.f3{top:5%;left:75%;transform:rotate(25deg);animation:fugaz 11s infinite;animation-delay:6s}
+@keyframes fugaz{0%,70%{opacity:0;transform:translateX(0) rotate(25deg)}75%{opacity:1;transform:translateX(150px) translateY(80px) rotate(25deg)}90%{opacity:0;transform:translateX(300px) translateY(160px) rotate(25deg)}100%{opacity:0}}
+@media(max-width:700px){.hero h1{font-size:38px}.mariposa{width:85px;height:70px}.tabla{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="estrellita e1">⭐</div><div class="estrellita e2">✨</div><div class="estrellita e3">🌟</div><div class="estrellita e4">✦</div><div class="estrellita e5">⭐</div><div class="estrellita e6">💫</div><div class="estrellita e7">✨</div><div class="estrellita e8">🌟</div><div class="estrellita e9">⭐</div><div class="estrellita e10">✨</div>
+<div class="fugaz f1"></div><div class="fugaz f2"></div><div class="fugaz f3"></div>
+<div class="mariposa v1"><svg viewBox="0 0 110 90"><g class="ala-izq"><path d="M55 40 C30 5 5 5 8 28 C10 45 30 48 55 42 Z" fill="#4facfe"/><path d="M55 45 C35 50 18 55 22 70 C26 85 48 78 55 50 Z" fill="#7ee8fa"/><circle cx="28" cy="26" r="5" fill="white"/><circle cx="35" cy="65" r="3" fill="white"/></g><g class="ala-der"><path d="M55 40 C80 5 105 5 102 28 C100 45 80 48 55 42 Z" fill="#4facfe"/><path d="M55 45 C75 50 92 55 88 70 C84 85 62 78 55 50 Z" fill="#7ee8fa"/><circle cx="82" cy="26" r="5" fill="white"/><circle cx="75" cy="65" r="3" fill="white"/></g><line x1="55" y1="10" x2="45" y2="2" stroke="#333" stroke-width="2"/><line x1="55" y1="10" x2="65" y2="2" stroke="#333" stroke-width="2"/><ellipse cx="55" cy="45" rx="4" ry="28" fill="#222"/><circle cx="55" cy="12" r="6" fill="#222"/></svg></div>
+<div class="mariposa v2"><svg viewBox="0 0 110 90"><g class="ala-izq"><path d="M55 40 C30 5 5 5 8 28 C10 45 30 48 55 42 Z" fill="#ff9a00"/><path d="M55 45 C35 50 18 55 22 70 C26 85 48 78 55 50 Z" fill="#ffde59"/><circle cx="28" cy="26" r="5" fill="white"/></g><g class="ala-der"><path d="M55 40 C80 5 105 5 102 28 C100 45 80 48 55 42 Z" fill="#ff9a00"/><path d="M55 45 C75 50 92 55 88 70 C84 85 62 78 55 50 Z" fill="#ffde59"/><circle cx="82" cy="26" r="5" fill="white"/></g><line x1="55" y1="10" x2="45" y2="2" stroke="#333" stroke-width="2"/><line x1="55" y1="10" x2="65" y2="2" stroke="#333" stroke-width="2"/><ellipse cx="55" cy="45" rx="4" ry="28" fill="#222"/><circle cx="55" cy="12" r="6" fill="#222"/></svg></div>
+<div class="mariposa v3"><svg viewBox="0 0 110 90"><g class="ala-izq"><path d="M55 40 C30 5 5 5 8 28 C10 45 30 48 55 42 Z" fill="#a78bfa"/><path d="M55 45 C35 50 18 55 22 70 C26 85 48 78 55 50 Z" fill="#f472b6"/><circle cx="28" cy="26" r="4" fill="#fff"/></g><g class="ala-der"><path d="M55 40 C80 5 105 5 102 28 C100 45 80 48 55 42 Z" fill="#a78bfa"/><path d="M55 45 C75 50 92 55 88 70 C84 85 62 78 55 50 Z" fill="#f472b6"/><circle cx="82" cy="26" r="4" fill="#fff"/></g><line x1="55" y1="10" x2="45" y2="2" stroke="#333" stroke-width="2"/><line x1="55" y1="10" x2="65" y2="2" stroke="#333" stroke-width="2"/><ellipse cx="55" cy="45" rx="4" ry="28" fill="#222"/><circle cx="55" cy="12" r="6" fill="#222"/></svg></div>
+<div class="mariposa v4"><svg viewBox="0 0 110 90"><g class="ala-izq"><path d="M55 40 C30 5 5 5 8 28 C10 45 30 48 55 42 Z" fill="#ff5da2"/><path d="M55 45 C35 50 18 55 22 70 C26 85 48 78 55 50 Z" fill="#ff9ecb"/><circle cx="28" cy="26" r="5" fill="white"/></g><g class="ala-der"><path d="M55 40 C80 5 105 5 102 28 C100 45 80 48 55 42 Z" fill="#ff5da2"/><path d="M55 45 C75 50 92 55 88 70 C84 85 62 78 55 50 Z" fill="#ff9ecb"/><circle cx="82" cy="26" r="5" fill="white"/></g><line x1="55" y1="10" x2="45" y2="2" stroke="#333" stroke-width="2"/><line x1="55" y1="10" x2="65" y2="2" stroke="#333" stroke-width="2"/><ellipse cx="55" cy="45" rx="4" ry="28" fill="#222"/><circle cx="55" cy="12" r="6" fill="#222"/></svg></div>
+<div class="mariposa v5"><svg viewBox="0 0 110 90"><g class="ala-izq"><path d="M55 40 C30 5 5 5 8 28 C10 45 30 48 55 42 Z" fill="#1e3a8a"/><path d="M55 45 C35 50 18 55 22 70 C26 85 48 78 55 50 Z" fill="#60a5fa"/><circle cx="28" cy="26" r="5" fill="#ffde59"/></g><g class="ala-der"><path d="M55 40 C80 5 105 5 102 28 C100 45 80 48 55 42 Z" fill="#1e3a8a"/><path d="M55 45 C75 50 92 55 88 70 C84 85 62 78 55 50 Z" fill="#60a5fa"/><circle cx="82" cy="26" r="5" fill="#ffde59"/></g><line x1="55" y1="10" x2="45" y2="2" stroke="#333" stroke-width="2"/><line x1="55" y1="10" x2="65" y2="2" stroke="#333" stroke-width="2"/><ellipse cx="55" cy="45" rx="4" ry="28" fill="#222"/><circle cx="55" cy="12" r="6" fill="#222"/></svg></div>
+<div class="mariposa v6"><svg viewBox="0 0 110 90"><g class="ala-izq"><path d="M55 40 C30 5 5 5 8 28 C10 45 30 48 55 42 Z" fill="#38bdf8"/><path d="M55 45 C35 50 18 55 22 70 C26 85 48 78 55 50 Z" fill="#a5f3fc"/><circle cx="25" cy="25" r="4" fill="#f472b6"/></g><g class="ala-der"><path d="M55 40 C80 5 105 5 102 28 C100 45 80 48 55 42 Z" fill="#38bdf8"/><path d="M55 45 C75 50 92 55 88 70 C84 85 62 78 55 50 Z" fill="#a5f3fc"/><circle cx="85" cy="25" r="4" fill="#f472b6"/></g><line x1="55" y1="10" x2="45" y2="2" stroke="#333" stroke-width="2"/><line x1="55" y1="10" x2="65" y2="2" stroke="#333" stroke-width="2"/><ellipse cx="55" cy="45" rx="4" ry="28" fill="#222"/><circle cx="55" cy="12" r="6" fill="#222"/></svg></div>
+<div class="mariposa v7"><svg viewBox="0 0 110 90"><g class="ala-izq"><path d="M55 40 C30 5 5 5 8 28 C10 45 30 48 55 42 Z" fill="#ef4444"/><path d="M55 45 C35 50 18 55 22 70 C26 85 48 78 55 50 Z" fill="#fda4af"/><circle cx="28" cy="26" r="5" fill="white"/></g><g class="ala-der"><path d="M55 40 C80 5 105 5 102 28 C100 45 80 48 55 42 Z" fill="#ef4444"/><path d="M55 45 C75 50 92 55 88 70 C84 85 62 78 55 50 Z" fill="#fda4af"/><circle cx="82" cy="26" r="5" fill="white"/></g><line x1="55" y1="10" x2="45" y2="2" stroke="#333" stroke-width="2"/><line x1="55" y1="10" x2="65" y2="2" stroke="#333" stroke-width="2"/><ellipse cx="55" cy="45" rx="4" ry="28" fill="#222"/><circle cx="55" cy="12" r="6" fill="#222"/></svg></div>
+<div class="mariposa v8"><svg viewBox="0 0 110 90"><g class="ala-izq"><path d="M55 40 C30 5 5 5 8 28 C10 45 30 48 55 42 Z" fill="#34d399"/><path d="M55 45 C35 50 18 55 22 70 C26 85 48 78 55 50 Z" fill="#a7f3d0"/><circle cx="28" cy="26" r="5" fill="white"/></g><g class="ala-der"><path d="M55 40 C80 5 105 5 102 28 C100 45 80 48 55 42 Z" fill="#34d399"/><path d="M55 45 C75 50 92 55 88 70 C84 85 62 78 55 50 Z" fill="#a7f3d0"/><circle cx="82" cy="26" r="5" fill="white"/></g><line x1="55" y1="10" x2="45" y2="2" stroke="#333" stroke-width="2"/><line x1="55" y1="10" x2="65" y2="2" stroke="#333" stroke-width="2"/><ellipse cx="55" cy="45" rx="4" ry="28" fill="#222"/><circle cx="55" cy="12" r="6" fill="#222"/></svg></div>
+
+<div class="barra-top"><span>FIN DE LA POBREZA - CBTIS 142 🦋⭐</span><span><a href="#inicio">Inicio</a><a href="#etapa1">Etapa 1</a><a href="#etapa2">Etapa 2</a><a href="#etapa3">Etapa 3</a><a href="#etapa4">Etapa 4</a><a href="#etapa5">Apoyos</a><a href="#etapa6">Plan México</a></span></div>
+<a href="#inicio" class="flecha-flotante" title="Volver al inicio">↑</a>
+
+<div class="hero" id="inicio">
+<h1>Fin de la<br>Pobreza 🦋</h1>
+<div class="info-box">
+<b>ODS 1 - Agenda 2030 de la ONU</b><br>
+Poner fin a la pobreza en todas sus formas en todo el mundo.<br><br>
+<b>Proyecto CBTis 142 - Veracruz</b><br>
+En México, el 29.6% de la población vivía en pobreza en 2024 (INEGI). Eso es 38.5 millones de personas. Veracruz es uno de los estados más afectados.
+</div>
+</div>
+
+<div class="seccion"><h2>Introducción - Fin de la Pobreza </h2><div class="contenido">
+<img class="foto" src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200" alt="Niños">
+<p class="pie-foto">En México, 3 de cada 10 personas viven en pobreza.</p>
+<p>El ODS 1 busca poner fin a la pobreza en México y en todo el mundo. En nuestro país, la pobreza no es solo no tener dinero, es no tener lo necesario para vivir con dignidad: comida suficiente, una casa segura, escuela, doctor, agua limpia y un trabajo digno.</p><br>
+<p>En México, una persona vive en pobreza cuando su ingreso no le alcanza para comprar lo básico y además le falta al menos una cosa importante, como ir al doctor, ir a la escuela, tener casa segura o tener comida suficiente. Eso lo medía el CONEVAL y ahora lo mide el INEGI.</p><br>
+<div class="destacado"><b>Datos reales de México 2024 (INEGI):</b><br>• 29.6% de la población en pobreza = 38.5 millones de personas<br>• 5.3% en pobreza extrema = 7.0 millones de personas<br>• Bajó de 46.8 millones en 2022 a 38.5 millones en 2024<br>• Estados con más pobreza: Chiapas 66.0%, Guerrero 58.1% y Oaxaca 51.6%<br>• Estados con menos pobreza: Baja California 9.9%, Baja California Sur 10.2% y Nuevo León 10.6%</div>
+<p>Veracruz también está entre los estados con más pobreza en México, por eso este tema nos toca de cerca a nosotros en el CBTis 142.</p>
+<div class="volver"><a href="#inicio">⬆ Volver al inicio</a></div>
+</div></div>
+
+<div class="seccion" id="etapa1"><h2>Etapa 1. ¿Qué es la Pobreza en México?</h2><div class="contenido">
+<img class="foto" src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=1200" alt="Comunidad">
+<p class="pie-foto">La pobreza en México afecta a familias enteras, del campo y de la ciudad.</p>
+<h3>Objetivo:</h3><p>Entender qué es realmente la pobreza en México, cómo se vive y por qué el ODS 1 quiere acabarla.</p>
+<h3>¿Qué significa vivir en pobreza en México?</h3><p>Vivir en pobreza en México significa que aunque trabajes todos los días, en el campo, en el mercado, en la calle o en una casa, el dinero no te alcanza para comer bien, para pagar la luz, para comprar medicinas o para que tus hijos sigan estudiando. No es flojera, es que las oportunidades no son iguales para todos en nuestro país.</p>
+<p>Por ejemplo, una familia en Veracruz puede tener casa, pero si no tiene agua potable, si los niños no van a la escuela y si cuando se enferman no pueden ir al doctor, esa familia ya vive en pobreza, aunque tenga un techo.</p>
+<h3>¿Cómo se mide la pobreza en México?</h3><ul>
+<li><b>Por ingreso:</b> Si lo que gana la familia no alcanza para comprar la canasta básica en México, que es comida, ropa, transporte y cosas de la casa.</li>
+<li><b>Por carencias sociales:</b> Si le falta educación, salud, seguridad social como IMSS o ISSSTE, vivienda de calidad, servicios básicos como agua y drenaje, o alimentación suficiente.</li>
+<li><b>Pobreza extrema:</b> Cuando la familia tiene 3 o más carencias y su ingreso es tan bajo que ni siquiera le alcanza para comer lo mínimo.</li>
+</ul>
+<h3>¿Quiénes viven más en pobreza en México?</h3><p>En México, las personas que más viven en pobreza son las que viven en comunidades rurales, las personas indígenas, las mujeres que cuidan solas a sus hijos, los adultos mayores sin pensión y los niños. En México, casi la mitad de los niños y jóvenes han vivido en pobreza alguna vez. No porque valgan menos, sino porque tienen menos acceso a escuela, trabajo y servicios.</p>
+<div class="volver"><a href="#inicio">⬆ Volver al inicio</a></div>
+</div></div>
+
+<div class="seccion" id="etapa2"><h2>Etapa 2. Causas de la Pobreza en México</h2><div class="contenido">
+<img class="foto" src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=1200" alt="Educación">
+<p class="pie-foto">En México, sin educación es más difícil conseguir un trabajo con buen sueldo.</p>
+<h3>Objetivo:</h3><p>Explicar por qué existe la pobreza en México, porque no aparece sola, tiene causas que se pueden entender y cambiar.</p>
+<ul>
+<li><b>1. Falta de empleo digno y salarios bajos en México:</b> Muchas personas en México trabajan todo el día, en el campo, en el tianguis, en la calle o en casas, pero ganan menos de lo que cuesta la canasta básica. Sin trabajo formal no tienen IMSS, aguinaldo, vacaciones ni ahorro. Si se enferman, pierden todo lo que ganaron. En México, casi la mitad de la población no tiene seguridad social.</li>
+<li><b>2. Falta de educación:</b> Cuando un niño o joven en México deja la escuela para trabajar y ayudar en su casa, después le cuesta mucho conseguir un trabajo mejor. En Veracruz, muchos jóvenes dejan la prepa para trabajar. Sin estudios, las puertas se cierran.</li>
+<li><b>3. Desigualdad de oportunidades en México:</b> No todos nacen con las mismas oportunidades en nuestro país. Donde naces, si eres mujer, si vives en una comunidad rural de Veracruz, Chiapas u Oaxaca, o si hablas una lengua indígena, influye en cuánto ganas y a qué servicios tienes acceso.</li>
+<li><b>4. Falta de servicios básicos:</b> En muchas comunidades de México no hay agua potable, drenaje, luz, internet o transporte. Sin agua limpia te enfermas, sin luz no puedes estudiar en la noche, sin internet no puedes hacer tareas ni buscar trabajo en el CBTis.</li>
+<li><b>5. Falta de seguridad social y salud:</b> Más de la mitad de los mexicanos no tiene acceso a IMSS o ISSSTE. Si alguien se enferma de gravedad en México, la familia tiene que gastar todos sus ahorros en medicinas y doctor particular, y se queda sin nada.</li>
+<li><b>6. Falta de apoyo al campo mexicano:</b> Muchos campesinos mexicanos no tienen apoyo para vender sus productos a buen precio, no tienen crédito ni capacitación, y por eso ganan muy poco aunque trabajen de sol a sol. Por eso muchos se van a la ciudad o a Estados Unidos.</li>
+</ul>
+<p>Como ves, la pobreza en México no es por una sola cosa, es por varias cosas juntas. Por eso para acabarla no basta con dar dinero, hay que mejorar la escuela, la salud, el trabajo y los servicios al mismo tiempo.</p>
+<div class="volver"><a href="#inicio">⬆ Volver al inicio</a></div>
+</div></div>
+
+<div class="seccion" id="etapa3"><h2>Etapa 3. Consecuencias de la Pobreza en México</h2><div class="contenido">
+<img class="foto" src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1200" alt="Apoyo">
+<p class="pie-foto">En México, la pobreza afecta la salud, la escuela y el futuro de las familias.</p>
+<h3>Objetivo:</h3><p>Mostrar cómo afecta la pobreza en la vida diaria de las familias mexicanas.</p>
+<ul>
+<li><b>1. Desnutrición y mala salud:</b> Si en México no alcanza para comida variada y saludable, los niños crecen con desnutrición, se enferman más, les cuesta concentrarse y aprender. Sin doctor ni medicinas, una gripa se puede volver algo grave.</li>
+<li><b>2. Deserción escolar en México:</b> Muchos niños y jóvenes mexicanos dejan la escuela para trabajar, cuidar a sus hermanitos o ayudar en su casa. Al dejar la escuela, después les cuesta más conseguir un buen empleo, y la pobreza se repite en la siguiente generación. Es un círculo que hay que romper.</li>
+<li><b>3. Estrés y salud mental:</b> Vivir en México preocupado por si va a alcanzar para comer, para pagar la renta o para las medicinas, causa mucho estrés, tristeza y cansancio en los papás y en los hijos.</li>
+<li><b>4. Exclusión social:</b> Las personas en pobreza en México a veces se sienten fuera, que no las toman en cuenta, que las tratan diferente por cómo visten o por dónde viven, en el campo o en la colonia.</li>
+<li><b>5. Trabajo infantil:</b> Cuando no alcanza el dinero en México, los niños salen a trabajar en vez de estudiar y jugar. Les quitan su infancia y su futuro.</li>
+<li><b>6. Vivienda insegura:</b> Muchas familias en México viven en casas con techo de lámina, piso de tierra, sin agua o sin baño. Cuando llueve se inundan, cuando hace frío pasan frío, y eso los enferma más. Esto pasa mucho en zonas de Veracruz.</li>
+</ul>
+<p>Por eso la pobreza en México no es solo un número, es una vida difícil todos los días.</p>
+<div class="volver"><a href="#inicio">⬆ Volver al inicio</a></div>
+</div></div>
+
+<div class="seccion" id="etapa4"><h2>Etapa 4. Cómo Acabar con la Pobreza en México</h2><div class="contenido">
+<img class="foto" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200" alt="Equipo">
+<p class="pie-foto">Acabar con la pobreza en México es trabajo de todos: gobierno, escuelas, familias y jóvenes.</p>
+<h3>Objetivo:</h3><p>Proponer soluciones reales que todos podemos hacer en México desde donde estamos.</p>
+<ul>
+<li><b>1. Educación para todos en México:</b> Que todos los niños y jóvenes mexicanos terminen la escuela y puedan seguir estudiando en el CBTis, en la universidad. La educación es la herramienta que más ayuda a salir de la pobreza en México.</li>
+<li><b>2. Empleo digno en México:</b> Trabajos con salario justo, horario, IMSS y prestaciones, no solo trabajos de un día. Cuando una persona en México tiene un trabajo digno, puede pagar su comida, su casa y la escuela de sus hijos.</li>
+<li><b>3. Mejorar los servicios básicos en México:</b> Que todas las comunidades mexicanas tengan agua potable, luz, drenaje, internet, caminos y transporte.</li>
+<li><b>4. Consumo responsable y apoyo local:</b> Comprar en negocios de tu comunidad en Veracruz, no desperdiciar comida, reciclar, cuidar el agua y apoyar a pequeños productores y artesanos mexicanos. Cuando compras local, el dinero se queda en tu comunidad.</li>
+<li><b>5. No discriminar y ayudar en comunidad:</b> Ayudar con voluntariado en México, donar ropa o comida que no usas, difundir información real sobre la pobreza y tratar a todos con respeto.</li>
+</ul>
+<h3>Metas del ODS 1 para México</h3>
+<ul>
+<li>Erradicar la pobreza extrema para todas las personas en México.</li>
+<li>Reducir a la mitad la pobreza en nuestro país.</li>
+<li>Que todos los mexicanos tengan acceso a servicios básicos, educación, salud y protección social.</li>
+<li>Ayudar a las personas más vulnerables de México cuando hay desastres o crisis, como huracanes e inundaciones en Veracruz.</li>
+</ul>
+<div class="volver"><a href="#inicio">⬆ Volver al inicio</a></div>
+</div></div>
+
+<div class="seccion" id="etapa5"><h2>Etapa 5. Apoyos que da la Presidenta de México 🇲🇽</h2><div class="contenido">
+<img class="foto" src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200" alt="México">
+<p class="pie-foto">La presidenta Claudia Sheinbaum: los Programas del Bienestar ya son derechos en la Constitución.</p>
+<p>La presidenta de México, <b>Claudia Sheinbaum Pardo</b>, continuó y amplió los <b>Programas para el Bienestar</b>. En 2026, estos programas benefician a <b>más de 42.8 millones de mexicanos</b> con una inversión de más de <b>un billón de pesos</b>. Ya no son solo ayudas, ahora son <b>derechos que están en la Constitución</b>, por eso no se pueden quitar.</p>
+<div class="destacado"><b>¿Por qué ayudan a acabar con la pobreza en México?</b><br>Porque dan dinero directo a las familias, sin intermediarios, a través de la Tarjeta del Banco del Bienestar. Así las familias mexicanas pueden comprar comida, pagar medicinas, mandar a sus hijos a la escuela y no quedarse sin nada cuando se enferman.</div>
+<h3>Tabla de apoyos 2026 en México</h3>
+<table class="tabla">
+<tr><th>Programa</th><th>¿Para quién es en México?</th><th>¿Cuánto da?</th></tr>
+<tr><td><b>Pensión Adultos Mayores</b></td><td>Personas de 65 años o más en todo México</td><td><b>$6,400 pesos bimestrales</b> - 13.8 millones de personas</td></tr>
+<tr><td><b>Pensión Mujeres Bienestar</b></td><td>Mujeres mexicanas de 60 a 64 años</td><td><b>$3,100 pesos bimestrales</b> - 2.8 millones de mujeres. Al cumplir 65 pasan a la pensión de adultos mayores</td></tr>
+<tr><td><b>Pensión Personas con Discapacidad</b></td><td>Personas con discapacidad permanente en México</td><td><b>$3,300 pesos bimestrales</b> - Más de 2 millones de personas</td></tr>
+<tr><td><b>Beca Rita Cetina</b></td><td>Alumnos de primaria y secundaria pública en México</td><td><b>$1,900 bimestrales por familia</b> + $700 por cada hijo extra en secundaria</td></tr>
+<tr><td><b>Beca Benito Juárez</b></td><td>Estudiantes de preparatoria pública, como CBTis</td><td><b>$1,900 pesos bimestrales</b> para que no dejen la escuela</td></tr>
+<tr><td><b>Jóvenes Construyendo el Futuro</b></td><td>Jóvenes de 18 a 29 años en México que no estudian ni trabajan</td><td><b>Un salario mínimo mensual</b> por capacitarse 1 año en un negocio o empresa</td></tr>
+<tr><td><b>Sembrando Vida</b></td><td>Campesinos mexicanos</td><td><b>$6,450 pesos mensuales</b> por sembrar árboles frutales y maderables</td></tr>
+<tr><td><b>Madres Trabajadoras</b></td><td>Mamás mexicanas que trabajan y tienen hijos pequeños</td><td><b>$1,650 pesos bimestrales</b> por cada niño</td></tr>
+<tr><td><b>Producción para el Bienestar</b></td><td>Productores del campo mexicano</td><td>Apoyo directo + fertilizantes gratuitos para sembrar maíz, frijol y más</td></tr>
+<tr><td><b>Bienpesca</b></td><td>Pescadores mexicanos</td><td>Apoyo para pescadores de Veracruz y todo México</td></tr>
+</table>
+<h3>Otros apoyos nuevos de la presidenta en México</h3>
+<ul>
+<li><b>Salud Casa por Casa:</b> 20,000 médicos y enfermeras van a la casa de los adultos mayores y personas con discapacidad en México a revisarlos, darles medicinas y cuidarlos sin que tengan que ir al hospital.</li>
+<li><b>La Escuela es Nuestra:</b> Dinero directo a más de 73,000 escuelas públicas de México para que los papás arreglen baños, techos, salones y computadoras.</li>
+<li><b>Becas para universidad y nuevos espacios en prepa:</b> En 2026 se crearon 200,000 nuevos lugares en preparatorias públicas de México y ya no hay examen de admisión en muchas prepas, para que ningún joven se quede sin estudiar.</li>
+<li><b>Apoyo a pueblos indígenas:</b> 13,500 millones de pesos para que las comunidades indígenas y afromexicanas de México decidan ellas mismas qué obras necesitan: agua, caminos, luz.</li>
+<li><b>Vivienda para el Bienestar:</b> Casas dignas para familias mexicanas que no tienen casa propia, con pagos accesibles.</li>
+</ul>
+<h3>Ejemplo en Veracruz y en tu vida</h3>
+<p>Si vives en Veracruz, estos apoyos se ven así: tu abuelita puede recibir su Pensión de Adultos Mayores, tu mamá la Pensión Mujeres Bienestar, tú la Beca Benito Juárez para seguir en el CBTis 142, y si tu familia siembra, puede recibir Sembrando Vida o fertilizantes. Por eso, aunque todavía hay pobreza en México, estos apoyos ayudan a que muchas familias ya no se queden sin comer ni sin escuela.</p>
+<div class="volver"><a href="#inicio">⬆ Volver al inicio</a></div>
+</div></div>
+
+<div class="seccion" id="etapa6"><h2>Etapa 6. ¿Cómo ayuda Claudia Sheinbaum a México y cómo combaten la pobreza? 🇲🇽</h2><div class="contenido">
+<img class="foto" src="https://images.unsplash.com/photo-1575320181282-9afab399332c?w=1200" alt="México">
+<p class="pie-foto">La idea de la presidenta es: "La economía al servicio de las personas, no las personas al servicio de la economía".</p>
+<p>La presidenta de México, <b>Claudia Sheinbaum Pardo</b>, es la primera mujer presidenta en la historia de México. Su gobierno dice que no solo quiere dar apoyos, sino <b>cambiar las causas de la pobreza en México</b> para que cada vez haya menos pobres. A eso le llama <b>Plan México</b> y <b>Prosperidad Compartida</b>.</p>
+<div class="destacado"><b>¿Qué resultado dice su gobierno que ya se logró?</b><br>• Más de <b>17 millones de personas salieron de la pobreza en México entre 2018 y 2026</b>, según el Banco Mundial<br>• La pobreza bajó de 41.9% en 2018 a 29.6% en 2024<br>• México tiene una de las tasas de desempleo más bajas del mundo</div>
+<h3>1. Subir el salario para que alcance para comer</h3>
+<p>Antes en México se presumía que teníamos "mano de obra barata", o sea que nos pagaban muy poquito. La presidenta dice que eso ya no.</p>
+<ul>
+<li><b>El salario mínimo subió 154% en términos reales en los últimos 8 años.</b></li>
+<li>En 2026 el salario mínimo es de <b>$315.04 pesos al día</b>.</li>
+<li>Su meta es que un salario mínimo alcance para <b>2.5 canastas básicas en 2030</b>, o sea que una familia sí pueda comer bien con lo que gana.</li>
+<li>Esto ayuda a 8.5 millones de trabajadores en México.</li>
+</ul>
+<p><b>¿Cómo combate la pobreza?</b> Si te pagan más, ya no necesitas que te den apoyo para comer, tú mismo puedes comprar tu comida, tu casa y la escuela de tus hijos.</p>
+<h3>2. Hacer que los apoyos sean un DERECHO, no un regalo</h3>
+<p>Antes los apoyos se daban solo cuando había elecciones. Ahora la presidenta los puso en la <b>Constitución</b>.</p>
+<ul>
+<li>Pensión de Adultos Mayores, Pensión de Discapacidad, Jóvenes Construyendo el Futuro y Sembrando Vida ya son derechos.</li>
+<li>Ningún otro presidente los puede quitar, porque ya son ley.</li>
+<li>El dinero llega <b>directo</b> a la Tarjeta del Banco del Bienestar, sin intermediarios, sin que nadie te pida nada a cambio.</li>
+</ul>
+<p><b>¿Cómo combate la pobreza?</b> Así las familias mexicanas ya saben que cada 2 meses van a tener su dinero seguro para comida y medicinas.</p>
+<h3>3. Salud y educación para todos en México</h3>
+<ul>
+<li><b>Salud Casa por Casa:</b> 20,000 médicos y enfermeras van a la casa de los abuelitos y personas con discapacidad en México a revisarlos gratis.</li>
+<li><b>IMSS-Bienestar:</b> Hospitales y clínicas gratis para las personas que no tienen IMSS ni ISSSTE.</li>
+<li><b>Becas para que nadie deje la escuela:</b> Beca Rita Cetina para primaria y secundaria, Beca Benito Juárez para prepa como el CBTis 142, y becas para universidad.</li>
+<li><b>La Escuela es Nuestra:</b> Dinero directo a más de 73,000 escuelas de México para arreglar baños, techos y salones.</li>
+<li><b>200,000 nuevos lugares en prepa</b> y ya no hay examen de admisión en muchas prepas públicas, para que ningún joven mexicano se quede sin estudiar.</li>
+</ul>
+<h3>4. Apoyar al campo mexicano para que produzca su propia comida</h3>
+<p>La presidenta dice que México debe producir lo que come, no comprar todo de otros países. A eso le llama <b>Soberanía Alimentaria</b>.</p>
+<ul>
+<li><b>Sembrando Vida:</b> Apoya a campesinos mexicanos para que siembren árboles y no se vayan a la ciudad.</li>
+<li><b>Producción para el Bienestar:</b> Apoyo a 1.9 millones de productores mexicanos.</li>
+<li><b>Fertilizantes gratuitos:</b> Más de 2 millones de agricultores mexicanos reciben fertilizante gratis.</li>
+<li><b>Bienpesca:</b> Apoyo a 200,000 pescadores mexicanos, muchos de Veracruz.</li>
+<li><b>Precio justo:</b> Que al campesino le paguen bien por su maíz, frijol, café y leche.</li>
+</ul>
+<h3>5. Plan México: empleos, trenes, carreteras y viviendas</h3>
+<p>Para combatir la pobreza en México, el gobierno también está invirtiendo en obras grandes que dan trabajo:</p>
+<ul>
+<li><b>Trenes de pasajeros y carga:</b> Más de 2,500 km de trenes nuevos para conectar a México.</li>
+<li><b>Carreteras:</b> 63 proyectos de carreteras en todo México, más de 5,000 km.</li>
+<li><b>Vivienda para el Bienestar:</b> 1.8 millones de casas nuevas para familias mexicanas que no tienen casa.</li>
+<li><b>Energía limpia:</b> Más luz y electricidad para todo México, con energías renovables.</li>
+<li><b>Polos de Desarrollo:</b> Fábricas y empresas en cada región de México, para que no todos tengan que irse a la Ciudad de México o a Estados Unidos a buscar trabajo.</li>
+</ul>
+<p>En total, el Plan México busca invertir <b>432 mil millones de dólares hasta 2030</b> entre gobierno y empresas, para que haya más empleos en México.</p>
+<h3>6. Ayudar primero a los que más lo necesitan en México</h3>
+<p>La frase de la presidenta es: <b>"Por el bien de todos, primero los pobres"</b>.</p>
+<ul>
+<li>Primero ayudan a Chiapas, Guerrero, Oaxaca y Veracruz, que son los estados con más pobreza en México.</li>
+<li>Primero ayudan a mujeres, niños, personas indígenas, personas con discapacidad y adultos mayores.</li>
+<li>Se da dinero directo a las comunidades indígenas para que ellas mismas decidan qué obra necesitan: agua, camino o luz.</li>
+</ul>
+<h3>¿Entonces cómo intentan acabar con la pobreza en México?</h3>
+<div class="destacado">
+<b>La estrategia de Claudia Sheinbaum tiene 3 pasos:</b><br>
+<b>1. Que ganes más:</b> Subir el salario mínimo.<br>
+<b>2. Que gastes menos:</b> Salud gratis, becas, apoyos al campo, para que no gastes todo en medicinas y escuela.<br>
+<b>3. Que tengas derechos:</b> Que los apoyos estén en la Constitución y nadie te los quite.
+</div>
+<h3>Conclusión: México sí puede acabar con la pobreza</h3>
+<p>Este proyecto nos enseñó que la pobreza en México no es culpa de las personas, tiene causas, tiene consecuencias y tiene solución. Con educación, trabajo digno y los apoyos del Gobierno de México de la presidenta Claudia Sheinbaum, más la ayuda de todos nosotros, podemos lograr que en México y en Veracruz cada vez haya menos personas viviendo en pobreza. El ODS 1 no es solo un tema de la escuela, es una meta para que todos los mexicanos vivamos con dignidad.</p>
+<p><b>Fuentes:</b> ONU - www.un.org/sustainabledevelopment/es/poverty | INEGI - Medición de Pobreza Multidimensional 2024 | Gobierno de México - Programas para el Bienestar 2026 | Secretaría de Bienestar | Plan México 2026</p>
+<div class="volver"><a href="#inicio">⬆ Volver al inicio</a></div>
+</div></div>
+
+<div class="footer">Proyecto CBTis 142 - Veracruz - ODS 1: Fin de la Pobreza en México 🇲🇽🦋⭐ | Hecho con Laravel y Scrum</div>
+</body>
+</html>
